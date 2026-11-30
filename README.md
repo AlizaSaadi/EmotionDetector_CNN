@@ -1,5 +1,14 @@
 # CNN Baselines for Facial Affect Recognition
 
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logoColor=white&logo=python)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logoColor=white&logo=pytorch)](https://pytorch.org/)
+[![torchvision](https://img.shields.io/badge/torchvision-EE4C2C?style=flat&logoColor=white&logo=pytorch)](https://pytorch.org/vision/stable/index.html)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logoColor=white&logo=scikitlearn)](https://scikit-learn.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logoColor=white&logo=numpy)](https://numpy.org/)
+[![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logoColor=white&logo=pandas)](https://pandas.pydata.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logoColor=white)](https://matplotlib.org/)
+[![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat&logoColor=white)](https://seaborn.pydata.org/)
+
 Multi-task CNNs for facial affect recognition: a single shared backbone that jointly predicts a **categorical facial expression** (8 classes) and **continuous valence/arousal** values. Four backbones — **ResNet18, EfficientNet-B0, VGG16, MobileNetV2** — are trained and compared under the same multi-task setup.
 
 ## How it works
